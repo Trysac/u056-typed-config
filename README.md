@@ -1,7 +1,6 @@
 # typed-config
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-typed-config)](https://pypi.org/project/trysac-typed-config/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-typed-config)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u056-typed-config/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u056-typed-config/actions/workflows/ci.yml)
 
 Typed configuration from environment, .env and JSON files into frozen dataclasses, with aggregated errors, masked secrets and generated docs
@@ -19,10 +18,12 @@ table and an example `.env` file. It supports scalars (`str`, `int`, `float`, `b
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-typed-config
+pip install "git+https://github.com/Trysac/u056-typed-config"
 # or
-uv add trysac-typed-config
+uv add "git+https://github.com/Trysac/u056-typed-config"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
